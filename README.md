@@ -1,2 +1,2 @@
 # YCSC-UNet
-The code of YCSC-
+The code of YCSC-UNet
