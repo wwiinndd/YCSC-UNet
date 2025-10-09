@@ -479,11 +479,9 @@ class YCSC(nn.Module):
         x5_1 = self.UpP0(x5)
 
         x6 = torch.cat((x5_1, x4), 1)
-        # raise Exception("{}, {}".format(x6.shape, x41.shape))
 
         #384
         x7 = self.UpP1(x6)
-        # raise Exception("{}, {}".format(x7.shape, x3.shape))
         x8 = torch.cat((x7, x3), 1)
 
         #192
@@ -500,11 +498,8 @@ class YCSC(nn.Module):
         out = self.OPut(x13)
         out = self.relu(out)
 
-        # raise Exception("{}".format(out.shape))
         return out
 
-    def name(self):
-        return "M_ANA"
 
 
 
